@@ -22,7 +22,7 @@ When developing offensive security tools, there's a dichotomy between wanting to
 Download PSAmsiClient.ps1 into memory and invoke it:
 
 ```
-PS > (Invoke-WebRequest 'https://github.com/cobbr/PSAmsi/raw/master/PSAmsiClient/ps1').Content | iex
+PS > (Invoke-WebRequest 'https://github.com/cobbr/PSAmsi/raw/master/PSAmsiClient.ps1').Content | iex
 ```
 
 ### Requirements
